@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+ *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+ }
+ a{
+    text-decoration: none;
+    list-style: none;
+ }
+ ol, ul{
+    list-style: none;
+ }
+
+body{
+     font-family: "Montserrat", sans-serif;
+     background-color: #1c1c1c;
+     color: aliceblue;
+}
+.container{
+    max-width: 1240px;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+.header{
+    padding-top: 27px;
+    padding-bottom: 27px;
+    border-bottom: 1px solid red;
+}
+.header__content_box{
+    display: flex;
+    gap: 32px;
+    align-items: center;
+}
+.header__auth_box{
+    color: aliceblue;
+    justify-content: space-between;
+    display: flex;
+    align-items: center;
+}
+.header_btn{
+    border-radius: 100px;
+padding: 18px 30px;
+width: 142px;
+height: 58px;
+background: #299764;
+}
+.bg_img{
+    background-image: url(./herop_btn.jpg);
+    mask-repeat: no-repeat;
+}
